@@ -7,9 +7,11 @@ To create TodoChecklister I'm using [VSCode](https://code.visualstudio.com/) wit
 - [EmmyLua](https://marketplace.visualstudio.com/items?itemName=tangzx.emmylua)
 
 ## How to set up [EmmyLua](https://emmylua.github.io/) on VS Code
-> The steps are for Windows 10 operating systems, but if you know what you're doing you can get it to work on other SOs as well.
+> The steps are for Windows 10 operating systems, but if you know how to set up environment variables in it you can get it to work on other SOs as well.
 
-EmmyLua is a language server(which uses lsp: language server protocol). It is a running server on your computer that analyzes your file and gives your IDE important information.
+EmmyLua is a language server(which uses lsp: language server protocol). It is a running server on your computer that analyzes your file and gives your IDE important information. The [EmmyLua](https://marketplace.visualstudio.com/items?itemName=tangzx.emmylua) extension depends on [JAVA SE SDK](https://www.oracle.com/technetwork/java/javase/downloads) installed, `JAVA_HOME` set to the installation folder of your sdk, and the SDK's `/bin` folder set up on your path.
+
+If you don't know how to do it, follow this simple tutorial:
 
 - First, you have to install the [JAVA SE SDK](https://www.oracle.com/technetwork/java/javase/downloads). While installing, make sure to write down your installation folder somewhere(in my case, `C:\Program Files\Java\jdk-13\`)  
     ![Java SDK Installation path](https://i.imgur.com/6hL59Hh.png)
