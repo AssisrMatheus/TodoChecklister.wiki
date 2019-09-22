@@ -38,5 +38,5 @@ EmmyLua is a language server(which uses lsp: language server protocol). It is a 
     - Repeat the same process clicking on the other `Edit...` button for the other `Path`.  
 - Confirm by click `OK` in every window.  
 - Install [EmmyLua extension](https://marketplace.visualstudio.com/items?itemName=tangzx.emmylua)
-- **Restart VSCode**
+- **Restart VSCode** and if it's still not working. Restart your computer.
 - It should now be working!! 🎉 🎉 🎉 
